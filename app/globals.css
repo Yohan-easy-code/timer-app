@@ -1,26 +1,30 @@
 @import "tailwindcss";
+@plugin "daisyui";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+@layer base {
+  /* Custom DaisyUI palette for `data-theme="mytheme"` */
+  [data-theme="mytheme"] {
+    color-scheme: dark;
+    --color-primary: #f69a27;
+    --color-primary-content: #0f0f0f;
+    --color-secondary: #f6d860;
+    --color-secondary-content: #0f0f0f;
+    --color-accent: #89488b;
+    --color-accent-content: #ffffff;
+    --color-neutral: #9a9a9a;
+    --color-neutral-content: #a2a2a2;
+    --color-base-100: #1e1e1e;
+    --color-base-200: #323232;
+    --color-base-300: #464646;
+    --color-base-content: #e6e6e6;
+    --color-warning: #6c5130;
+    --color-warning-content: #ec9517;
+    --color-success: #2d613a;
+    --color-success-content: #43d74b;
   }
 }
 
+html,
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  height: 100%;
 }
